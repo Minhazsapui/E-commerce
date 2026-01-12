@@ -1,0 +1,20 @@
+
+
+-- Admin table
+CREATE TABLE admins (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL,
+    password VARCHAR(100) NOT NULL
+);
+
+INSERT INTO admins (username, password) VALUES ('sakilaha2019@gmail.com', 'Sakil@8675');
+
+-- Product table
+CREATE TABLE products (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    category VARCHAR(50) NOT NULL,
+    image VARCHAR(255) NOT NULL,
+    buy_link VARCHAR(500) NOT NULL
+);
